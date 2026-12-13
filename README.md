@@ -36,12 +36,12 @@ so run the build after changes before using the standalone test commands.
 ## Project structure
 
 ```
-public/                static assets served as-is (favicons)
+public/                static assets served as-is (favicons, humans.txt, images/ for blog post diagrams)
 src/
 ├── components/         reusable UI (Nav, Footer, AppWindow, PostCard, WorldMap, ...)
 ├── content/blog/       blog posts as Markdown
 ├── content.config.ts   blog collection schema (frontmatter Astro type-checks)
-├── data/               generated data (world-dots.json for the About map)
+├── data/               world-dots.json (generated, About map) and mount-up.txt (hand-made Career banner)
 ├── layouts/            page shells (BaseLayout, BlogLayout)
 ├── scripts/            shared theme, Help, shortcuts, and article section tracking
 ├── pages/              file-based routes — each file is a URL

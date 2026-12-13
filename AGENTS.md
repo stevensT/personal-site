@@ -95,7 +95,8 @@ shared theme, shortcut preference, and native Help dialog controls.
 - `astro.config.mjs` — Tailwind Vite plugin + `site: 'https://stanferd.dev'`
   (used for canonical / Open Graph URLs); `compressHTML: true` preserves Astro 6
   inline spacing through the Astro 7 migration.
-- `public/` — static assets served as-is (favicons).
+- `public/` — static assets served as-is (favicons, `humans.txt`, and `images/`
+  for blog post diagrams).
 
 ### Design system
 Terminal / CLI aesthetic, dark by default. Tokens: bg `#0d1117` (window),
